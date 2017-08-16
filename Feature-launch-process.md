@@ -40,9 +40,9 @@ Language features implemented in V8 go over three stages: experimental implement
 
 ## Experimental implementation
 
-Anyone who wants to implement a feature in V8 must contact [v8-users@googlegroups.com](v8-users@googlegroups.com) with an intent-to-implement e-mail. Then follow these steps:
+Anyone who wants to implement a feature in V8 must contact [v8-users@googlegroups.com](v8-users@googlegroups.com) with an “intent to implement” email. Then follow these steps:
 
-- Clarify the feature status with regard to the criteria in the guidelines on this page (TC39 acceptance, interest from browser vendors, testing plans) in an intent-to-implement e-mail.
+- Clarify the feature status with regard to the criteria in the guidelines on this page (TC39 acceptance, interest from browser vendors, testing plans) in an “intent to implement” email.
 - Provide a design doc to clarify V8 code base impact.
 - The implementation should also consider DevTools support.
 - Implement the feature under a `--harmony-X` flag.
@@ -72,3 +72,5 @@ The following technical criteria must be met for shipping:
 1. The implementation is complete; any feedback received from the staged implementation is addressed.
 2. No technical debt: the V8 team is satisfied with the feature’s implementation quality (including basic DevTools support).
 3. **Performance** is consistent with our high-performance goals.
+
+Before landing the CL that enables the flag by default, an “intent to ship” email is sent to to [v8-users@googlegroups.com](https://groups.google.com/d/forum/v8-users) and [blink-dev@chromium.org](https://groups.google.com/a/chromium.org/d/forum/blink-dev). For V8/JS features, this email is just an FYI to blink-dev; it doesn’t need sign-off from Blink API owners.
