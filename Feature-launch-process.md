@@ -4,7 +4,7 @@ The V8 project aims to develop a high-performance, standards-compliant ECMAScrip
 
 We strive to be responsible stewards of JavaScript language, balancing interoperability and innovation. Our guidelines align closely with those of [Blink project](https://www.chromium.org/blink#new-features). Keep in mind that these are directional beacons, not bright-line rules.
 
-## Compatibility Risk
+## Compatibility risk
 
 Factors that reduce compatibility risk include:
 - **Acceptance at TC39 committee**. TC39 is a primary steward of JavaScript language. We track progress of language features through [the TC39 process](https://tc39.github.io/process-document/) and consider features that reach higher stages more stable and ready for implementation. The V8 team is actively involved in the TC39 committee and champions new features when appropriate.
@@ -20,7 +20,7 @@ In prioritizing the work of implementing new features, we will prefer those whic
 
 For every change we implement we want to validate our design and implementation every step of the way. As such, we aim to have a **robust set of use cases** for new features we implement; ideally, we want to be involved with the community, identifying **groups of developers ready and willing to provide feedback** for our implementations.
 
-## Technical Considerations
+## Technical considerations
 
 From day one, V8 has been all about performance. We strive to set standards for JavaScript performance across browsers, both by implementing advanced optimizations and by building robust benchmarks in our [Octane benchmarking suite](http://chromium.github.io/octane/).
 
@@ -58,7 +58,7 @@ At this stage, the feature becomes available in V8 under the `--es-staging` flag
 - Conformance tests are in place
 - Performance regression tests are in place
 
-## Turning the flag on - shipping feature to the open Web
+## Turning the flag on — shipping the feature to the open Web
 
 As the implementation of a feature progresses, we evaluate community feedback on feature design and implementation. The V8 team makes a decision to turn the feature on by default based on the community opinion of the feature and the technical maturity of the implementation.
 
