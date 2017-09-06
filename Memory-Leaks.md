@@ -1,4 +1,4 @@
-(from Ulan's email)
+_**(from Ulan's email)**_
 
 If you're investigating a memory leak and wonder why an object is not garbage collected, you can now use %DebugTrackRetainingPath(object) to print the actual retaining path of the object on each GC.
 
@@ -17,7 +17,7 @@ let closure = foo();
 gc();
 
 > out/x64.release/d8 --allow-natives-syntax --track-retaining-path --expose-gc test.js
-
+```
 #################################################
 Retaining path for 0x245c59f0c1a1:
 
@@ -42,3 +42,4 @@ Distance from root 1: 0x1fbb02e03d91 <FixedArray[279]>
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Root: (Isolate)
 -------------------------------------------------
+```
