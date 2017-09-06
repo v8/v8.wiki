@@ -32,6 +32,7 @@
       * [Stack Trace API](Stack-Trace-API)
       * [ARM debugging](ARM-Debugging)
       * [GDB JIT Interface](GDB-JIT-Interface)
+      * [Memory Leaks](Memory-Leaks)
    * Writing Optimizable JavaScript
       * [Suggested readings](Suggested-Readings)
       * [V8 internal profiler](V8-Profiler)
