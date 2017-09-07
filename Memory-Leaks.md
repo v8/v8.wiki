@@ -1,13 +1,12 @@
 _**(from Ulan's email)**_
 
-If you're investigating a memory leak and wonder why an object is not garbage collected, you can now use %DebugTrackRetainingPath(object) to print the actual retaining path of the object on each GC.
+If you're investigating a memory leak and wonder why an object is not garbage collected, you can now use `%DebugTrackRetainingPath(object)` to print the actual retaining path of the object on each GC.
 
-This requires --allow-natives-syntax --track-retaining-path run-time flags and works both in release and debug modes. More info in the CL description.
+This requires `--allow-natives-syntax --track-retaining-path` run-time flags and works both in release and debug modes. More info in the CL description.
 
-Example (use debug mode or v8_enable_object_print = true for much more verbose output):
+Consider the following `test.js`:
 
-> cat test.js
-
+```js
 function foo() {
   let x = { bar: "bar"};
   %DebugTrackRetainingPath(x);
@@ -15,9 +14,12 @@ function foo() {
 }
 let closure = foo();
 gc();
-
-> out/x64.release/d8 --allow-natives-syntax --track-retaining-path --expose-gc test.js
 ```
+
+Example (use debug mode or `v8_enable_object_print = true` for much more verbose output):
+
+```
+$ out/x64.release/d8 --allow-natives-syntax --track-retaining-path --expose-gc test.js
 #################################################
 Retaining path for 0x245c59f0c1a1:
 
