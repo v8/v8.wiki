@@ -20,15 +20,15 @@ Use `v8gen.py` to generate an arm release or debug build:
 
 Then run `gn args out.gn/arm.release' and make sure you have the following keys:
 
-    target_os = "android"
-    target_cpu = "arm"
+    target_os = "android"      # These lines need to be changed manually
+    target_cpu = "arm"         # as v8gen.py assumes a simulator build.
     v8_target_cpu = "arm"
     is_component_build = false
 
 The keys should be the same for debug builds. If you are building for an arm64 device like the Pixel C, which supports 32bit and 64bit binaries, the keys should look like this:
 
-    target_os = "android"
-    target_cpu = "arm64"
+    target_os = "android"      # These lines need to be changed manually
+    target_cpu = "arm64"       # as v8gen.py assumes a simulator build.
     v8_target_cpu = "arm64"
     is_component_build = false
 
