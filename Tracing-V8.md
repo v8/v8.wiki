@@ -30,7 +30,7 @@ To get Runtime Call Statistics, please record the trace with the following 2 cat
 
 # Enabling GC Object Statistics in tracing
 
-To get the GC Object Statistics in tracing, you need to collect a trace with `disabled-by-default.v8.gc_stats` category enabled also you need to use the following js-flags:
+To get the GC Object Statistics in tracing, you need to collect a trace with `disabled-by-default-v8.gc_stats` category enabled also you need to use the following js-flags:
 ```
 --track_gc_object_stats --noincremental-marking
 ```
