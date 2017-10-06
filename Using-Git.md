@@ -14,7 +14,7 @@ apt-get install git
 ```
   1. **depot\_tools**. See [instructions](http://dev.chromium.org/developers/how-tos/install-depot-tools).
   1. For **push access**, you need to setup a .netrc file with your git password:
-    1. Go to https://chromium.googlesource.com/new-password - login with your committer account (e.g. @chromium.org account, non-chromium.org ones work too). Note: creating a new password doesn't automatically revoke any previously created passwords.
+    1. Go to https://chromium.googlesource.com/new-password - login with your committer account (e.g. @chromium.org account, non-chromium.org ones work too). Note: creating a new password doesn't automatically revoke any previously created passwords. Please make sure you use the same email as the one set for `git config user.email`.
     1. Have a look at the big, grey box containing shell commands. Paste those lines into your shell.
 
 ## How to start
