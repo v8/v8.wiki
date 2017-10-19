@@ -45,3 +45,6 @@ Distance from root 1: 0x1fbb02e03d91 <FixedArray[279]>
 Root: (Isolate)
 -------------------------------------------------
 ```
+
+# Debugger Support
+While in a debugger session (e.g. gdb/lldb), and assuming you passed the above flags to the process (i.e. `--allow-natives-syntax --track-retaining-path`), you may be able to `print isolate->heap()->PrintRetainingPath(HeapObject*)` on an object of interest.
