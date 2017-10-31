@@ -2,7 +2,7 @@ V8 includes a test framework that allows you to test the engine. The framework l
 
 ## Running the V8 tests
 
-Before you run the tests, you will have to build V8 with GYP using the instructions [here](http://code.google.com/p/v8-wiki/wiki/BuildingWithGYP) or with GN using the instructions [here](https://github.com/v8/v8/wiki/Building%20with%20GN) - see below.
+Before you run the tests, [build V8 with GN](https://github.com/v8/v8/wiki/Building-with-GN).
 
 You can append `.check` to any build target to have tests run for it, e.g.
 ```
@@ -12,7 +12,8 @@ make release.check
 make check # builds and tests everything (no dot before "check"!)
 ```
 
-Before submitting patches, you should always run the quickcheck target, which builds a fast debug build and runs only the most relevant tests:
+Before submitting patches, you should always run the `quickcheck` target, which builds a fast debug build and runs only the most relevant tests:
+
 ```
 make quickcheck
 ```
@@ -65,23 +66,18 @@ Sometimes all of the above tests pass but WebKit build bots fail. To make sure W
 tools/run-tests.py --progress=verbose --outdir=out --arch=ia32 --mode=release webkit --timeout=200
 ```
 
-Replace --arch and other parameters with values that match your build options.
+Replace `--arch` and other parameters with values that match your build options.
 
 ## Running Microbenchmarks
 
-Under `test/js-perf-test` we have microbenchmarks to track feature performance. There is a special runner for these, `tools/run_perf.py`. Run them like:
+Under `test/js-perf-test` we have microbenchmarks to track feature performance. There is a special runner for these: `tools/run_perf.py`. Run them like:
 ```
-  python -u tools/run_perf.py --arch x64 
-      --binary-override-path ~/v8/out.gn/x64.release/d8 
-      test/js-perf-test/JSTests.json
+tools/run_perf.py --arch x64 --binary-override-path out.gn/x64.release/d8 test/js-perf-test/JSTests.json
 ```
 
 If you don't want to run all the JSTests, you can provide a filter argument:
 ```
-  python -u tools/run_perf.py --arch x64 
-      --binary-override-path ~/v8/out.gn/x64.release/d8 
-      --filter JSTests/TypedArrays 
-      test/js-perf-test/JSTests.json
+tools/run_perf.py --arch x64 --binary-override-path out.gn/x64.release/d8 --filter JSTests/TypedArrays test/js-perf-test/JSTests.json
 ```
 
 ## Updating the bytecode expectations
