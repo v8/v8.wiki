@@ -96,7 +96,7 @@ and then updating the default set of inputs by passing the `--rebaseline` flag t
  ./out.gn/x64.release/generate-bytecode-expectations --rebaseline
 ```
 
-The updated goldens will be available in ` test/cctest/interpreter/bytecode_expectations/`
+The updated goldens will be available in ` test/cctest/interpreter/bytecode_expectations/`.
 
 ## Adding a new bytecode expectations test
 
