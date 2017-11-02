@@ -54,15 +54,6 @@ out/ia32.release/d8 --prof --log-snapshot-positions script.js
 tools/linux-tick-processor --snapshot-log=out/ia32.release/obj.target/v8_snapshot/geni/snapshot.log v8.log
 ```
 
-# Programmatic Control of Profiling
-If you would like to control in your application when profile samples are collected, you can do so.
-
-First you'll probably want to use the `--noprof-auto` command line switch which prevents the profiler from automatically starting to record profile ticks.
-
-Profile ticks will not be recorded until your application specifically invokes these APIs:
-  * `V8::ResumeProfiler()` - start/resume collection of data
-  * `V8::PauseProfiler()` - pause collection of data
-
 # Example Output
 
 ```
