@@ -1,9 +1,9 @@
 # Introduction
 
-V8 has built-in sample based profiling. Profiling is turned off by default, but can be enabled via the --prof command line option. The sampler records stacks of both JavaScript and C/C++ code.
+V8 has built-in sample based profiling. Profiling is turned off by default, but can be enabled via the `--prof` command line option. The sampler records stacks of both JavaScript and C/C++ code.
 
 # Build
-Build the d8 shell following the instructions at [[Building with GYP|Building with GYP]].
+Build the d8 shell following the instructions at [[Building with GN|Building with GN]].
 
 
 # Command Line
@@ -39,6 +39,17 @@ Mac OS X:
 ```
 tools/mac-tick-processor v8.log
 ```
+
+## Web UI for --prof
+
+Preprocess the log with `--preprocess` (to resolve C++ symbols, etc).
+
+
+```
+$V8_PATH/tools/linux-tick-processor --preprocess > v8.json
+```
+
+Open the browser at [tools/profview/index.html](https://github.com/v8/v8/blob/master/tools/profview/index.html) and select the `v8.json` file there. 
 
 ## Snapshot-based VM build and builtins reporting
 
