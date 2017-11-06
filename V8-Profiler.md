@@ -51,6 +51,8 @@ $V8_PATH/tools/linux-tick-processor --preprocess > v8.json
 
 Open the browser at [tools/profview/index.html](https://github.com/v8/v8/blob/master/tools/profview/index.html) and select the `v8.json` file there. 
 
+![Sample Output V8 profiler](https://lh3.googleusercontent.com/1MYUbJLJI8xR4UY39FSgc0c69jplrPWhCFpck6pcD7OC57tLtfXrckvL8knUaWprLYa66wKThjrX2Io=w1920-h1059-rw)
+
 ## Snapshot-based VM build and builtins reporting
 
 When a snapshot-based VM build is being used, code objects from a snapshot that don't correspond to functions are reported with generic names like _"A builtin from the snapshot"_, because their real names are not stored in the snapshot. To see the names the following steps must be taken:
