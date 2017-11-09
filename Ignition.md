@@ -1,4 +1,4 @@
-V8 will feature an interpreter called Ignition. Ignition is a fast low-level register-based interpreter written using the backend of [[TurboFan]]. The V8 blog post presents a [high-level overview](https://v8project.blogspot.co.uk/2016/08/firing-up-ignition-interpreter.html) of the Ignition interpreter. More details can be found in the following resources:
+V8 features an interpreter called Ignition. Ignition is a fast low-level register-based interpreter written using the backend of [[TurboFan]]. The V8 blog post presents a [high-level overview](https://v8project.blogspot.co.uk/2016/08/firing-up-ignition-interpreter.html) of the Ignition interpreter. More details can be found in the following resources:
 
 ## Talks
 * [V8: Hooking up the Ignition to the Turbofan](https://docs.google.com/presentation/d/1chhN90uB8yPaIhx_h2M3lPyxPgdPmkADqSNAoXYQiVE/edit)
