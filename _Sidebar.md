@@ -50,7 +50,7 @@
       * [[External] V8 API](http://v8.paulfryzel.com/docs/master/index.html)
    * Under the hood
       * [Design elements](Design-Elements)
-      * [Interpreter](Interpreter)
+      * [Ignition](Ignition)
       * [TurboFan](TurboFan)
       * [CodeStubAssembler built-ins](CodeStubAssembler-Builtins)
 
