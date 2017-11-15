@@ -198,3 +198,20 @@ TF_BUILTIN(MathIs42, MathBuiltinsAssembler) {
 Why should you care about TFS builtins at all? Why not leave the code inline (or extracted into a helper method for better readability)?
 
 An important reason is code space: builtins are generated at compile-time and included in the V8 snapshot, thus unconditionally taking up (significant) space in every created isolate. Extracting large chunks of commonly used code to TFS builtins can quickly lead to space savings in the 10s to 100s of KBs.
+
+## Testing stub-linkage builtins
+
+Even though our new builtin uses a non-standard (at least non-C++) calling convention, it’s possible to write test cases for it. The following code can be added to [test/cctest/compiler/test-run-stubs.cc](https://cs.chromium.org/chromium/src/v8/test/cctest/compiler/test-run-stubs.cc?l=1&rcl=4cab16db27808cf66ab883e7904f1891f9fd0717) to test the builtin on all platforms:
+
+```C++
+TEST(MathIsHeapNumber42) {
+  HandleAndZoneScope scope;
+  Isolate* isolate = scope.main_isolate();
+  Heap* heap = isolate->heap();
+  Zone* zone = scope.main_zone();
+
+  StubTester tester(isolate, zone, Builtins::kMathIs42);
+  Handle<Object> result1 = tester.Call(Handle<Smi>(Smi::FromInt(0), isolate));
+  CHECK(result1->BooleanValue());
+}
+```
