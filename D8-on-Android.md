@@ -49,30 +49,34 @@ adb push /file/you/want/to/push /data/local/tmp/v8/
 
 
 # Compile V8 for Android
-Currently two architectures (`android_arm` and `android_ia32`) are supported, each in `debug` or `release` mode. The following steps work equally well for both ARM and ia32, on either the emulator or real devices.
-  * compile:
+gn args should specify:
 ```
-make android_arm.release -j16
+is_component_build = false
+target_cpu = "arm"
+target_os = "android"
+v8_android_log_stdout = true
 ```
-  * push the resulting binary to the device:
+
+You may use goma, and specify debug or not, and symbol levels, as usual.
+
+Assuming you build to out/android_arm.release, copy the binaries and support files over:
+
 ```
 adb push out/android_arm.release/d8 /data/local/tmp/v8/d8
+adb push out/android_arm.release/snapshot_blob.bin /data/local/tmp/v8/
+adb push out/android_arm.release/natives_blob.bin /data/local/tmp/v8/
 ```
-  * the most comfortable way to run it is from your workstation's shell as a one-off command (rather than starting an interactive shell session on the device), that way you can use pipes or whatever to process the output as necessary:
+The most comfortable way to run it is from your workstation's shell as a one-off command (rather than starting an interactive shell session on the device), that way you can use pipes or whatever to process the output as necessary:
 ```
 adb shell /data/local/tmp/v8/d8 <parameters>
 ```
   * warning: when you cancel such an "adb shell whatever" command using Ctrl+C, the process on the phone will sometimes keep running.
-  * Alternatively, use the `.check` suffix to automatically push test binaries and test cases onto the device and run them.
-```
-make android_arm.release.check
-```
 
 
 # Profile
   * compile a binary, push it to the device, keep a copy of it on the host
 ```
-make android_arm.release -j16
+ninja -C android_arm.release
 adb push out/android_arm.release/d8 /data/local/tmp/v8/d8-version.under.test
 cp out/android_arm.release/d8 ./d8-version.under.test
 ```
