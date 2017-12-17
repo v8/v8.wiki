@@ -1,6 +1,6 @@
 # Ignition Bytecode Format
 
-The full list of supported bytecodes is found in `src/interpreter/bytecodes.h`. This document aims to give a high-level overview of the actual bytecodes.
+The full list of supported bytecodes is found in [`src/interpreter/bytecodes.h`](https://github.com/v8/v8/blob/master/src/interpreter/bytecodes.h). This document aims to give a high-level overview of the actual bytecodes.
 
 ## Extended width operands
 
@@ -35,3 +35,15 @@ Loads the `null` value into the accumulator register.
 ### `LdaTheHole`
 
 Loads the special `the_hole` value into the accumulator register, which is used to implement *temporal dead zones (TDZs)*.
+
+### `LdaTrue`
+
+Loads the `true` value into the accumulator register.
+
+### `LdaFalse`
+
+Loads the `false` value into the accumulator register.
+
+### `LdaConstant` `<idx>`
+
+Loads the value at the given `<idx>` from the constant tables into the accumular register.
