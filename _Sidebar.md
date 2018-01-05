@@ -47,6 +47,7 @@
       * [Version numbers](Version-numbers)
       * [Built-in functions](Built-in-functions)
       * [i18n support](i18n-support)
+      * [Untrusted code mitigations](Untrusted-code-mitigations) 
       * [[External] V8 API](http://v8.paulfryzel.com/docs/master/index.html)
    * Under the hood
       * [Design elements](Design-Elements)
