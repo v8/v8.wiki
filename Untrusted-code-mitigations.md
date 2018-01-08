@@ -25,7 +25,7 @@ Embedders should be aware that the mitigations may come with a performance trade
 
 ## Sandbox untrusted execution in a separate process
 
-If you execute untrusted JavaScript and WebAssembly code in a separate process from any sensitive data, the potential impact of SSCA is greatly reduced. Through process isolation, SSCA attacks will only be able to observe data that is sandboxed inside the same process along with the executing code and not data from other processes.
+If you execute untrusted JavaScript and WebAssembly code in a separate process from any sensitive data, the potential impact of SSCA is greatly reduced. Through process isolation, SSCA attacks are only able to observe data that is sandboxed inside the same process along with the executing code, and not data from other processes.
 
 ## Consider tuning your offered high-precision timers
 
