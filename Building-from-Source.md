@@ -37,24 +37,24 @@ More in-depth information can be found [here](https://github.com/v8/v8/wiki/Buil
     gclient sync
     ```
 
-3.b. (only on linux, only needed once) Install build dependencies by executing the following in your terminal/shell:
+4. (only on linux, only needed once) Install build dependencies by executing the following in your terminal/shell:
 
     ```sh
     ./build/install-build-deps.sh
     ```
-4. Generate the necessary build files by executing the following in your terminal/shell:
+5. Generate the necessary build files by executing the following in your terminal/shell:
 
     ```sh
     tools/dev/v8gen.py x64.release
     ```
 
-5. Compile the source by executing the following in your terminal/shell:
+6. Compile the source by executing the following in your terminal/shell:
 
     ```sh
     ninja -C out.gn/x64.release
     ```
 
-6. Run the tests by executing the following in your terminal/shell:
+7. Run the tests by executing the following in your terminal/shell:
 
     ```sh
     tools/run-tests.py --gn
