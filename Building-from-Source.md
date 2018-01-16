@@ -37,6 +37,11 @@ More in-depth information can be found [here](https://github.com/v8/v8/wiki/Buil
     gclient sync
     ```
 
+3.b. (only on linux, only needed once) Install build dependencies by executing the following in your terminal/shell:
+
+    ```sh
+    ./build/install-build-deps.sh
+    ```
 4. Generate the necessary build files by executing the following in your terminal/shell:
 
     ```sh
