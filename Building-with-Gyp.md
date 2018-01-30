@@ -1,7 +1,7 @@
 **Build issues? File a bug at code.google.com/p/v8/issues or ask for help on v8-users@googlegroups.com.**
 
 ***
-**GYP has been deprecated in favor of [[GN|Building with GN]].**
+**GYP has been retired since V8 6.5. Please use [[GN|Building with GN]] instead.**
 ***
 # Building V8
 
