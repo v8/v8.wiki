@@ -24,7 +24,7 @@ Apply your patch, i.e., replace node/deps/v8 with a copy of v8 (lkgr branch) and
 ```
 $V8/tools/release/update_node.py $V8 $NODE
 cd $NODE
-./configure && make -j48 test
+./configure --build-v8-with-gn && make -j48 test
 ```
 You can run single tests.
 ```
