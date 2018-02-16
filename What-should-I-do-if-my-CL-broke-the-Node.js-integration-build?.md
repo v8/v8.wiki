@@ -32,7 +32,7 @@ You can run single tests.
 ```
 For debug builds, set v8_optimized_debug in common.gypi to true and run 
 ```
-./configure --debug && make -j48 test
+./configure --debug --build-v8-with-gn && make -j48 test
 ```
 
 To run the debug binary, run `./node_g` rather than `./node`
@@ -54,7 +54,7 @@ git checkout -b vee-eight-lkgr v8-fork/vee-eight-lkgr
 Make sure you have the correct branch and check that the current version builds and runs. Then create a new branch for your fix.
 ```
 git checkout vee-eight-lkgr
-./configure && make -j48 test
+./configure --build-v8-with-gn && make -j48 test
 git checkout -b fix-something
 ```
 ### Apply your patch
@@ -63,7 +63,7 @@ Replace node/deps/v8 with a copy of v8 (lkgr branch) and build Node.
 ```
 $V8/tools/release/update_node.py $V8 $NODE
 cd $NODE
-./configure && make -j48 test
+./configure --build-v8-with-gn && make -j48 test
 ```
 ### Make fixes to Node
 
@@ -75,7 +75,7 @@ git commit -m "subsystem: fix something"
 
 Build and run the tests again. Double check that your formatting looks like the rest of the file.
 ```
-./configure && make -j48 test
+./configure --build-v8-with-gn && make -j48 test
 make lint
 git push origin fix-something
 ```
