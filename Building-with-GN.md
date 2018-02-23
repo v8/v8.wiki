@@ -15,6 +15,10 @@ All build dependencies are fetched by running:
 
 ```gclient sync```
 
+(Only on linux, only needed once) Build dependencies are installed by running:
+
+```./build/install-build-deps.sh```
+
 GN itself is distributed with [`depot_tools`](https://www.chromium.org/developers/how-tos/install-depot-tools).
 
 ## Building
