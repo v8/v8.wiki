@@ -35,7 +35,7 @@ tools/run-tests.py --arch-and-mode=ia32.release [--outdir=foo]
 
 Or you can run individual tests:
 ```
-tools/run-tests.py --arch=ia32 cctest/test-heap/SymbolTable mjsunit/delete-in-eval
+tools/run-tests.py --arch=ia32 cctest/test-heap/SymbolTable/* mjsunit/delete-in-eval
 ```
 
 Run the script with `--help` to find out about its other options, `--outdir` defaults to `out`. Also note that using the `cctest` binary to run multiple tests in one process is not supported.
