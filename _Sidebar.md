@@ -21,6 +21,7 @@
    * [Handling of ports](Handling-of-Ports)
    * [Reporting security bugs](Reporting-security-bugs)
    * [Node.js integration build](What-should-I-do-if-my-CL-broke-the-Node.js-integration-build%3F)
+   * [How to change V8 public API](How-to-change-V8-public-API)
 * Automated test infrastructure
    * [API stability](API-stability)
    * [Blink layout tests](Blink-layout-tests)
