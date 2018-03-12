@@ -22,7 +22,7 @@ git checkout -b vee-eight-lkgr v8-fork/vee-eight-lkgr
 
 Apply your patch, i.e., replace node/deps/v8 with a copy of v8 (lkgr branch) and build Node. 
 ```
-$V8/tools/release/update_node.py $V8 $NODE
+$V8/tools/node/update_node.py $V8 $NODE
 cd $NODE
 ./configure --build-v8-with-gn && make -j48 test
 ```
