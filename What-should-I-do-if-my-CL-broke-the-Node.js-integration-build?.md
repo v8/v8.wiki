@@ -65,6 +65,13 @@ $V8/tools/release/update_node.py $V8 $NODE
 cd $NODE
 ./configure --build-v8-with-gn && make -j48 test
 ```
+
+The ninja build is quite a bit faster, but does not offer a `test` target.
+```
+./configure --build-v8-with-gn && autoninja -C out/Release
+tools/test.py
+```
+
 ### Make fixes to Node
 
 Make your changes to Node (not to deps/v8) and commit them.
