@@ -20,7 +20,7 @@
    * [Becoming a committer](Becoming-a-committer)
    * [Handling of ports](Handling-of-Ports)
    * [Reporting security bugs](Reporting-security-bugs)
-   * [Node.js integration build](What-should-I-do-if-my-CL-broke-the-Node.js-integration-build%3F)
+   * [Node.js integration build](What-to-do-if-your-CL-broke-the-Node.js-integration-build)
    * [How to change V8 public API](How-to-change-V8-public-API)
 * Automated test infrastructure
    * [API stability](API-stability)
