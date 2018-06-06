@@ -34,7 +34,9 @@ To run the tests right after the build, run:
 
 ```tools/dev/gm.py x64.release.check```
 
-This helper script outputs all commands it's executing, so one can easily track them and re-execute if necessary.
+This helper script outputs all commands it's executing, so one can easily track them and re-execute if necessary. Using the script it's also possible to build the required binaries and run specific tests with a single command:
+
+```tools/dev/gm.py x64.debug mjsunit/foo cctest/test-bar/*```
 
 #### Build instructions (convenience workflow) 
 
