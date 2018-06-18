@@ -1,4 +1,4 @@
-![](images/v8logo.png)
+![](images/branding/v8logo.png)
 
 # What is V8?
 
