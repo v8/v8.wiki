@@ -209,7 +209,7 @@ void GetPointX(Local<String> property,
 }
 
 void SetPointX(Local<String> property, Local<Value> value,
-               const PropertyCallbackInfo<Value>& info) {
+               const PropertyCallbackInfo<void>& info) {
   Local<Object> self = info.Holder();
   Local<External> wrap = Local<External>::Cast(self->GetInternalField(0));
   void* ptr = wrap->Value();
