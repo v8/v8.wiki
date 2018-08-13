@@ -32,6 +32,7 @@
       * [V8 Inspector API](Debugging-over-the-V8-Inspector-API)
       * [Stack Trace API](Stack-Trace-API)
       * [ARM debugging](ARM-Debugging)
+      * [Debugging Builtins with GDB](Debugging-Builtins-with-GDB)
       * [GDB JIT Interface](GDB-JIT-Interface)
       * [Memory Leaks](Memory-Leaks)
    * Writing Optimizable JavaScript
