@@ -7,7 +7,7 @@ The instructions below assume that you already have a [checkout of V8](https://g
 
 If you intend to develop on V8, i.e., send patches and work with changelists, you’ll need to install the dependencies as described [here](https://github.com/v8/v8/wiki/Using-Git).
 
-More information on GN can be found in [Chromium's documentation](https://www.chromium.org/developers/gn-build-configuration) or [GN's own](https://chromium.googlesource.com/chromium/src/+/master/tools/gn/docs).
+More information on GN can be found in [Chromium's documentation](https://www.chromium.org/developers/gn-build-configuration) or [GN's own](https://gn.googlesource.com/gn/+/master/docs/).
 
 ## Prerequisite: Build dependencies
 
