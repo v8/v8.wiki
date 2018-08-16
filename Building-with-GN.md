@@ -52,7 +52,7 @@ List available configurations (or bots from a master):
 
 ```tools/dev/v8gen.py list -m client.v8```
 
-Build like a particular bot from waterfall client.v8 in folder foo:
+Build like a particular bot from waterfall `client.v8` in folder `foo`:
 
 ```tools/dev/v8gen.py -b "V8 Linux64 - debug builder" -m client.v8 foo```
 
