@@ -1,4 +1,4 @@
-As of V8 6.9, there's a more convenient way to debug CSA / ASM / Torque builtins in GDB (and possibly other debuggers).
+As of V8 v6.9, there's a more convenient way to debug CSA / ASM / Torque builtins in GDB (and possibly other debuggers).
 
 It's now possible to create breakpoints from within GDB:
 
@@ -28,9 +28,9 @@ Builtins are also visible in stack traces:
 Caveats:
 - Only works with embedded builtins (no ia32 yet, sorry).
 - Breakpoints can only be set at the start of the builtin.
-- The initial breakpoint in Isolate::Init is needed prior to setting the builtin breakpoint, since GDB modifies the binary and we verify a hash of the builtins section in the binary at startup. Otherwise, V8 will complain about a hash mismatch:
+- The initial breakpoint in `Isolate::Init` is needed prior to setting the builtin breakpoint, since GDB modifies the binary and we verify a hash of the builtins section in the binary at startup. Otherwise, V8 complains about a hash mismatch:
 
-```
-# Fatal error in ../../src/isolate.cc, line 117
-# Check failed: d.Hash() == d.CreateHash() (11095509419988753467 vs. 3539781814546519144).
-```
+   ```
+   # Fatal error in ../../src/isolate.cc, line 117
+   # Check failed: d.Hash() == d.CreateHash() (11095509419988753467 vs. 3539781814546519144).
+   ```
