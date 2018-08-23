@@ -1,14 +1,13 @@
-In order to be able to build V8 from scratch **on Linux/Mac for x64** please heed the following steps:
+In order to be able to build V8 from scratch on Windows/Linux/Mac for x64 please heed the following steps:
 
 ## Getting the V8 source TL;DR
 
 More in-depth information can be found [here](https://github.com/v8/v8/wiki/Checking%20out%20source).
 
-1. [Install Git](https://github.com/v8/v8/wiki/Using%20Git#prerequisites)
+1. On Linux or Mac, first install [git](https://github.com/v8/v8/wiki/Using%20Git#prerequisites) and then [depot_tools](http://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up).
+  On Windows, follow the Chromium instructions ([for Googlers](https://goto.google.com/building-chrome-win), [otherwise](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#Setting-up-Windows)) to install Visual Studio, Debugging tools for Windows and depot_tools (which on Windows includes git).
 
-2. [Install `depot_tools`](https://www.chromium.org/developers/how-tos/install-depot-tools)
-
-3. Update `depot_tools` by executing the following into your terminal/shell:
+2. Update `depot_tools` by executing the following into your terminal/shell. On Windows, this has to be done in the Command Prompt (cmd.exe), as opposed to PowerShell or others.
 
     ```sh
     gclient
