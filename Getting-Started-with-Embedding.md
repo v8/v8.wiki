@@ -21,7 +21,7 @@ These concepts are discussed in greater detail in the [[Embedder's Guide|Embedde
 Follow the steps below to run the example yourself:
 
 1. Download the V8 source code by following the [[git|Using-Git]] instructions.
-1. The instructions for this hello world example has last been tested with V8 7.1.11. You can check out this branch with `git checkout refs/tags/7.1.11 -b sample -t`
+1. The instructions for this hello world example have last been tested with V8 7.1.11. You can check out this branch with `git checkout refs/tags/7.1.11 -b sample -t`
 1. Create a build configuration using the helper script:
     ```bash
     tools/dev/v8gen.py x64.release.sample
