@@ -21,28 +21,18 @@ These concepts are discussed in greater detail in the [[Embedder's Guide|Embedde
 Follow the steps below to run the example yourself:
 
 1. Download the V8 source code by following the [[git|Using-Git]] instructions.
-1. This hello world example is compatible with version 6.8. You can check out this branch with `git checkout -b 6.8 -t branch-heads/6.8`
-1. Create a build configuration using the helper script: `tools/dev/v8gen.py x64.release`
-1. Edit the default build configuration by running `gn args out.gn/x64.release`. Add these lines to your configuration: 
-
-    ```
-    is_component_build = false
-    v8_static_library = true
-    use_custom_libcxx = false
-    use_custom_libcxx_for_host = false
-    ```
-1. Build via `ninja -C out.gn/x64.release` on a Linux x64 system to generate the correct binaries.
+1. The instructions for this hello world example has last been tested with V8 7.1.11. You can check out this branch with `git checkout refs/tags/7.1.11 -b sample -t`
+1. Create a build configuration using the helper script: `tools/dev/v8gen.py x64.release.sample`. You can inspect and manually edit the build configuration by running `gn args out.gn/x64.release.sample`.
+1. Build via `ninja -C out.gn/x64.release,sample v8_monolith` on a Linux x64 system to generate the correct binaries.
 1. Compile `hello-world.cc`, linking to the static libraries created in the build process. For example, on 64bit Linux using the GNU compiler:
 
+    ```bash
+   g++ -I. -Iinclude samples/hello-world.cc -o hello_world -lv8_monolith -Lout.gn/x64.release.sample/obj/ -pthread -std=c++0x
     ```
-    g++ -I. -Iinclude samples/hello-world.cc -o hello-world -Wl,--start-group \
-    out.gn/x64.release/obj/{libv8_{base,libbase,external_snapshot,libplatform,libsampler},\
-    third_party/icu/libicu{uc,i18n},src/inspector/libinspector}.a \
-    -Wl,--end-group -lrt -ldl -pthread -std=c++0x
+1. For more complex code, V8 will fail without an ICU data file. Copy this file to where your binary is stored: 
+    ```bash
+   cp out.gn/x64.release.sample/icudtl.dat .
     ```
-1. V8 requires its 'startup snapshot' to run. Copy the snapshot files to where your binary is stored:
-`cp out.gn/x64.release/*.bin .`
-1. For more complex code, V8 will fail without an ICU data file. Copy this file as well: `cp out.gn/x64.release/icudtl.dat .`
 1. Run the `hello_world` executable file at the command line.
 e.g. On Linux, in the V8 directory, run:
 `./hello_world`
