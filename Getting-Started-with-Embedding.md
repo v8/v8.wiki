@@ -23,8 +23,8 @@ Follow the steps below to run the example yourself:
 1. Download the V8 source code by following the [[git|Using-Git]] instructions.
 1. The instructions for this hello world example has last been tested with V8 7.1.11. You can check out this branch with `git checkout refs/tags/7.1.11 -b sample -t`
 1. Create a build configuration using the helper script: `tools/dev/v8gen.py x64.release.sample`. You can inspect and manually edit the build configuration by running `gn args out.gn/x64.release.sample`.
-1. Build via `ninja -C out.gn/x64.release,sample v8_monolith` on a Linux x64 system to generate the correct binaries.
-1. Compile `hello-world.cc`, linking to the static libraries created in the build process. For example, on 64bit Linux using the GNU compiler:
+1. Build via `ninja -C out.gn/x64.release.sample v8_monolith` on a Linux x64 system to generate the static library.
+1. Compile `hello-world.cc`, linking to the static library created in the build process. For example, on 64bit Linux using the GNU compiler:
 
     ```bash
    g++ -I. -Iinclude samples/hello-world.cc -o hello_world -lv8_monolith -Lout.gn/x64.release.sample/obj/ -pthread -std=c++0x
