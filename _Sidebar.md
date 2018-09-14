@@ -22,9 +22,10 @@
    * [Reporting security bugs](Reporting-security-bugs)
    * [Node.js integration build](What-to-do-if-your-CL-broke-the-Node.js-integration-build)
    * [How to change V8 public API](How-to-change-V8-public-API)
-* Automated test infrastructure
+* Test infrastructure
    * [API stability](API-stability)
    * [Blink layout tests](Blink-layout-tests)
+   * [Flake bisect](Flake-bisect)
 * Documentation
    * [Using D8](Using-D8)
       * [D8 on Android](D8-on-Android)
