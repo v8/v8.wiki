@@ -95,4 +95,4 @@ When two people are merging at the same time a race-condition can happen in the 
   1. Check status of the fix with ```tools/release/mergeinfo.py```
   1. Add Merge-Request-{Branch} to the issue
   1. Wait until somebody adds Merge-Approved-{Branch}
-  1. Merge
+  1. [Merge](https://github.com/v8/v8/wiki/Merging-&-Patching#step-1-run-the-script)
