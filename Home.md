@@ -6,7 +6,7 @@ V8 is Google’s open source high-performance JavaScript engine, written in C++.
 
 **Quick links:** [Introduction](Introduction) | [Getting Started with Embedding](Getting-Started-with-Embedding) | [Contributing](Contributing).
 
-Additionally to this wiki you can find more information here:
+In addition to this wiki you can find more information here:
 
 * *User mailing list*: http://groups.google.com/group/v8-users
 * *V8 blog*: http://v8project.blogspot.com/
